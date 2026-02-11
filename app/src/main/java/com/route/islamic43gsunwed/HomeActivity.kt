@@ -11,7 +11,7 @@ import com.route.islamic43gsunwed.databinding.ActivityHomeBinding
 import com.route.islamic43gsunwed.fragments.hadeth.HadethFragment
 import com.route.islamic43gsunwed.fragments.quran.QuranFragment
 import com.route.islamic43gsunwed.fragments.RadioFragment
-import com.route.islamic43gsunwed.fragments.TasbeehFragment
+import com.route.islamic43gsunwed.fragments.tasbeeh.TasbeehFragment
 
 class HomeActivity : AppCompatActivity() {
     private lateinit var binding: ActivityHomeBinding
