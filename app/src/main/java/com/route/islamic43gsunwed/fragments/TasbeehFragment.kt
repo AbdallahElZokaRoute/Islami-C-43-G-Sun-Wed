@@ -11,6 +11,9 @@ import com.route.islamic43gsunwed.databinding.FragmentTasbeehBinding
 
 class TasbeehFragment : Fragment() {
     private lateinit var binding: FragmentTasbeehBinding
+    var counter = 0
+    val azkarList = listOf<String>("سبحان الله", "الحمد لله", "الله اكبر")
+    var index = 0
     override fun onCreateView(
         inflater: LayoutInflater,
         container: ViewGroup?,
@@ -22,5 +25,26 @@ class TasbeehFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+        binding.sebhaText.text = azkarList[0]
+        binding.sebhaBody.setOnClickListener {
+            binding.sebhaBody.animate().rotationBy(15f).start()
+            if(counter < 33){
+                counter++
+            } else {
+                binding.sebhaText.text = azkarList[checkAzkarInRange()]
+                counter = 0
+            }
+            binding.sebhaCounter.text = counter.toString()
+        }
+    }
+
+    fun checkAzkarInRange(): Int {
+        if (index + 1 < 4) {
+            index++
+            return index
+        } else {
+            index = 0
+            return index
+        }
     }
 }
