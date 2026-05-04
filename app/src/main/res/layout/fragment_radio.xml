@@ -11,8 +11,9 @@
         android:layout_height="0dp"
         android:contentDescription="@string/app_name"
         android:src="@drawable/quran_image"
+        android:layout_marginTop="16.dp"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHeight_percent="0.14"
+        app:layout_constraintHeight_percent="0.19"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
