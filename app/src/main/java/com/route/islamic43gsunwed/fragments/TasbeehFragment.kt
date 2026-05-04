@@ -5,8 +5,6 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.fragment.app.Fragment
-import com.route.islamic43gsunwed.databinding.FragmentHadethBinding
-import com.route.islamic43gsunwed.databinding.FragmentQuranBinding
 import com.route.islamic43gsunwed.databinding.FragmentTasbeehBinding
 
 class TasbeehFragment : Fragment() {
