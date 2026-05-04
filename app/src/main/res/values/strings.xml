@@ -5,4 +5,6 @@
     <string name="radio">Radio</string>
     <string name="tasbeeh">Tasbeeh</string>
     <string name="suras_list">Suras List</string>
+    <string name="volume">Volume</string>
+    <string name="play_pause">Play/Pause</string>
 </resources>
